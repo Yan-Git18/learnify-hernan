@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203558450603",
+    "project_id": "learnify-hernan",
+    "storage_bucket": "learnify-hernan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203558450603:android:025f20983725b94fa34eee",
+        "android_client_info": {
+          "package_name": "com.example.learnify_practica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmQSgRLHoFcLGLoKuFc3-wHYh9LxTcr8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
